@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Construc SolutionsV2</title>
+    
+
+     <!--  swiper slaider -->
+      <link rel="stylesheet" href="assets/swiper/swiper-bundle.min.css">
+      <!-- fin swiper slaider-->
+
+      <!-- YA DESCARGADO FONT-AWESOME-->
+      <link rel="stylesheet" href="assets/font-awesome/css/all.min.css">
+      <!--  -->
+      
+      
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/nav.css" />
+    <link rel="stylesheet" href="assets/css/colores.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+    <link rel="stylesheet" href="assets/css/testimonios.css">
+    <link rel="stylesheet" href="assets/css/sliders.css" />
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/nosotros.css">
+    <link rel="stylesheet" href="assets/css/contacto.css">
+    
+
+    
+  </head>
+  <body>
+    <!-- BARRA SUPERIOR  -->
+    <div class="topBar">
+      <div class="topBarContent">
+        <div class="contactInfo">
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-brands fa-whatsapp"></i> +51 933 354 836</span
+            ></a
+          >
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-solid fa-envelope"></i>
+              ventas@construcsolutions.com</span
+            ></a
+          >
+        </div>
+        <div class="socialIcons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <header>
+      <div class="containerMenu">
+        <div class="overlayMenu"></div>
+
+        <!-- Logo -->
+        <div class="containerOpenLogo">
+          <a href="index.html">
+            <img src="assets/img/LOGO.png" alt="Josdri Tech" />
+          </a>
+        </div>
+
+        <!-- Navegación -->
+        <nav>
+          <ul class="idmenu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li class="submenu">
+              <a href="#" class="submenu-toggle">
+                PRODUCTOS
+                <i class="fa-solid fa-chevron-down flecha"></i>
+              </a>
+              <ul class="submenu-items">
+                <li><a href="conectores.html">Conectores</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="detalleProducto.html">Det-producto </a></li>
+              </ul>
+            </li>
+            <li><a href="servicio-alquiler.html">SERVICIO DE ALQUILER</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+          </ul>
+        </nav>
+
+        <!-- Iconos -->
+        <div class="containerButtons">
+          <div class="searchBox">
+            <!--  -->
+            <input
+              type="text"
+              placeholder="Buscar un producto..."
+              style="display: none"
+            />
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <div class="flexBuscador">
+            <!--Agregar para el response buscador-->
+            <div class="responseSearchButtonBox">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <span class="nav-bar" id="btnMenu"><span></span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="spaceNav"></div>
+
+    <!--buscador despejable-->
+    <div class="search-box">
+      <div class="search-wrapper">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Buscar productos..."
+        />
+        <button class="search-clear" type="button">
+          <i class="fas fa-times"></i>
+        </button>
+        <button class="search-submit" id="search-submit-btn" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+      <div class="search-results"></div>
+      <!--Va sin nada dentro ya que al escribir algun dato en el overlay recien me trae los datos-->
+      <button class="search-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="overlay"></div>
+    <!---->
+
+<section class="banner-nosotros"
+    style="
+        background:
+            linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.55) 0%,
+                rgba(0, 0, 0, 0.35) 40%,
+                rgba(0, 0, 0, 0.20) 70%,
+                rgba(0, 0, 0, 0.05) 100%
+            ),
+            url('assets/img/banner/contacto.png');
+            background-repeat:no-repeat ;
+            background-size: cover;
+            background-position: center;
+    ">
+        
+    <div class="w100 contenidoNosotros">
+        <div class="bloque-texto-nosotros">
+            <h1 class="titleNosotros">Contacto</h1>
+            
+        </div>
+    </div>
+
+</section>
+
+
+
+<section>
+  <div class="w100">
+    <div class="flex-container-contacto">
+      <div class="container-img-contacto">
+        <img src="assets/img/banner/contacto-1.png" alt="">
+      </div>
+      <div class="container-formulario">
+        <h2>CONTÁCTANOS</h2>
+        <p class="parrafo-contacto">Completa los campos y comentanos que producto necesitas.</p>
+        <form action="" method="POST">
+
+          <div class="flex-input">
+            <div class="input">
+              <label for="nombre1">Nombre y Apellidos <span>*</span></label>
+              <input type="text" id="nombre1" name="nombre1">
+            </div>
+            <div class="input">
+              <label for="dni">DNI o RUC </label>
+              <input type="text" id="dni" name="nombre1">
+            </div>
+          </div>
+
+          <div class="flex-input">
+            <div class="input">
+              <label for="celular">Celular / WhatsApp <span>*</span></label>
+              <input type="text" id="celular" name="nombre1">
+            </div>
+            <div class="input">
+              <label for="correo">Correo electrónico <span>*</span></label>
+              <input type="text" id="correo" name="nombre1">
+            </div>
+          </div>
+
+          <div class="input-textarea">
+            <label for="mensaje">Mensaje <span>*</span></label>
+            <textarea id="mensaje" cols="18" name="mensaje"></textarea>
+          </div>
+
+          <label class="flex-checkbox">
+            <input type="checkbox" id="privacidad" name="privacidad">
+            <p class="text-checkbox">Acepto la política de privacidad</p>
+          </label>
+
+          <div class="flex-button btn-descarga enviar-form">
+            <button type="submit" class="btn-1 dowloand">
+               Enviar Correo
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="w100">
+    <div class="flex-container-tipo-contacto">
+      <div class="contact">
+        <div class="contenedor-icon">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3>Información de Contacto</h3>
+        <div class="flex-contact">
+          <a href="#">+51 933 354 836</a>
+          <a href="#">info@construc.com</a>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="contenedor-icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h3>ubícanos</h3>
+        <div class="flex-contact">
+          <a href="#">La dirección completa iria aqui</a>
+          
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="contenedor-icon">
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <h3>WhatsApp</h3>
+        <div class="flex-contact">
+          <a href="#">+51 933 354 836</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <footer>
+    <div class="w100">
+      <div class="flex-container-footer">
+        <div class="footer">
+          <a href="index.html" class="container-img-footer">
+            <img src="assets/img/LOGO.png" alt="">
+          </a>
+          <div class="flex-container-iconos">
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-envelope"></i> ventas@construcsolutions.com</a></div>
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-phone"></i> +51 933 354 836</a></div>
+          </div>
+          
+          <div class="flex-redes">
+            
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          
+          
+          
+        </div>
+
+        <div class="footer">
+          <h3>LA EMPRESA</h3>
+          <a class="flecha" href="nosotros.html"><i class="fa-solid fa-play"></i> NOSOTROS</a>
+          <a class="flecha" href="detalleProducto.html"><i class="fa-solid fa-play"></i> PRODUCTOS</a>
+          <a class="flecha" href="contacto.html"><i class="fa-solid fa-play"></i> CONTACTO</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> Lunes – Viernes: 9.00am – 6:00pm </a>
+        </div>
+
+        <div class="footer">
+          <h3>CATEGORÍAS</h3>
+          <a class="flecha" href="conectores.html"><i class="fa-solid fa-play"></i> CONECTORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> TERMINACIONES - EMPALMES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> AISLADORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i>CABLES Y CONDUCTORES </a>
+          <a class="flecha" href="categorias.html"><i class="fa-solid fa-play"></i>VER TODOS</a>
+        </div>
+
+        <div class="footer">
+          <h3>POLÍTICAS</h3>
+          <a class="flecha" href="politica-privacidad.html"><i class="fa-solid fa-play"></i> Política de privacidad</a>
+          <a class="flecha" href="libro-reclamaciones.html"><i class="fa-solid fa-play"></i> Términos y condiciones</a>
+          <a class="flecha" href="politica-de-envios.html"><i class="fa-solid fa-play"></i> Política de envíos</a>
+          <a href="libro-reclamaciones.html"><img src="assets/img/libro-reclamaciones.png" alt="libro-reclamaciones"></a>
+        </div>
+
+
+      
+      </div>
+    </div>
+  </footer>
+  <div class="Flexcopyright">
+    <p>© 2025 CONSTRUC SOLUTIONS S.A.C. Todos los derechos reservados.  |  <a target="_blank" href="https://www.enfoqueweb.pe/">Enfoque Web</a> </p>
+    <button class="btn-scrolltop" id="btn_scrolltop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+      
+  </div>
+  <!-- iniciamos footer-->
+
+
+
+  <script>
+    const btn_scrolltop = document.getElementById("btn_scrolltop")
+      btn_scrolltop.addEventListener('click', () => {
+        window.scrollTo(0, 0)
+      })
+
+      window.onscroll = () => {
+      add_btn_scrolltop()
+      }
+
+      const add_btn_scrolltop = () => {
+      if (window.scrollY < 800) {
+        btn_scrolltop.classList.remove("btn-scrolltop-active")
+      } else {
+        btn_scrolltop.classList.add("btn-scrolltop-active")
+      }
+    }
+  </script>
+
+      
+
+    <script src="assets/js/nav.js"></script>
+       
+     <!-- scrtip swipper -->
+      <script src="assets/swiper/swiper-bundle.min.js"></script>
+    <!-- fin -->
+     
+    <script src="assets/js/sliders.js"></script>
+  </body>
+</html>

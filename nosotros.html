@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Construc SolutionsV2</title>
+
+    <!--  swiper slaider -->
+      <link rel="stylesheet" href="assets/swiper/swiper-bundle.min.css">
+    <!-- fin swiper slaider-->
+
+    <!-- YA DESCARGADO FONT-AWESOME-->
+      <link rel="stylesheet" href="assets/font-awesome/css/all.min.css">
+    <!--  -->
+    
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/nav.css" />
+    <link rel="stylesheet" href="assets/css/colores.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+    <link rel="stylesheet" href="assets/css/testimonios.css">
+    <link rel="stylesheet" href="assets/css/sliders.css" />
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/nosotros.css">
+    
+
+  </head>
+  <body>
+    <!-- BARRA SUPERIOR  -->
+    <div class="topBar">
+      <div class="topBarContent">
+        <div class="contactInfo">
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-brands fa-whatsapp"></i> +51 933 354 836</span
+            ></a
+          >
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-solid fa-envelope"></i>
+              ventas@construcsolutions.com</span
+            ></a
+          >
+        </div>
+        <div class="socialIcons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <header>
+      <div class="containerMenu">
+        <div class="overlayMenu"></div>
+
+        <!-- Logo -->
+        <div class="containerOpenLogo">
+          <a href="index.html">
+            <img src="assets/img/LOGO.png" alt="Josdri Tech" />
+          </a>
+        </div>
+
+        <!-- Navegación -->
+        <nav>
+          <ul class="idmenu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li class="submenu">
+              <a href="#" class="submenu-toggle">
+                PRODUCTOS
+                <i class="fa-solid fa-chevron-down flecha"></i>
+              </a>
+              <ul class="submenu-items">
+                <li><a href="conectores.html">Conectores</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="detalleProducto.html">Det-producto </a></li>
+              </ul>
+            </li>
+            <li><a href="servicio-alquiler.html">SERVICIO DE ALQUILER</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+          </ul>
+        </nav>
+
+        <!-- Iconos -->
+        <div class="containerButtons">
+          <div class="searchBox">
+            <!--  -->
+            <input
+              type="text"
+              placeholder="Buscar un producto..."
+              style="display: none"
+            />
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <div class="flexBuscador">
+            <!--Agregar para el response buscador-->
+            <div class="responseSearchButtonBox">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <span class="nav-bar" id="btnMenu"><span></span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="spaceNav"></div>
+
+    <!--buscador despejable-->
+    <div class="search-box">
+      <div class="search-wrapper">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Buscar productos..."
+        />
+        <button class="search-clear" type="button">
+          <i class="fas fa-times"></i>
+        </button>
+        <button class="search-submit" id="search-submit-btn" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+      <div class="search-results"></div>
+      <!--Va sin nada dentro ya que al escribir algun dato en el overlay recien me trae los datos-->
+      <button class="search-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="overlay"></div>
+    <!---->
+
+<section class="banner-nosotros"
+    style=" 
+        background:
+            linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.55) 0%,
+                rgba(0, 0, 0, 0.35) 40%,
+                rgba(0, 0, 0, 0.20) 70%,
+                rgba(0, 0, 0, 0.05) 100%
+            ),
+            url('assets/img/banner/nosotros.png');
+            background-repeat:no-repeat ;
+            background-size: cover;
+            background-position: center;
+    ">
+        
+    <div class="w100 contenidoNosotros">
+        <div class="bloque-texto-nosotros">
+            <h1 class="titleNosotros">Nosotros</h1>
+            
+        </div>
+    </div>
+
+</section>
+
+
+
+<!-- QUIENES SOMOS-->
+ <section>
+    <div class="w100">
+        <div class="flex-container-quienes-somos">
+            <div class="container-info-nosotros">
+                <h2 class="subtitleGen subtitleGen-left">¿QUIÉNES <span>SOMOS</span></h2>
+                
+                <p class="parrafo-nosotros">
+                    Somos una empresa <span>especializada en la venta y distribución de materiales eléctricos de baja y media tensión </span> , comprometida con ofrecer productos de calidad, seguridad y alto rendimiento.
+                </p>
+                <p class="parrafo-nosotros">
+                    Brindamos soluciones confiables y eficientes para proyectos residenciales, comerciales e industriales, respaldados por marcas reconocidas, y un firme compromiso con la satisfacción de nuestros clientes
+                </p>
+             
+                <div class="flex-button">
+                    
+                    <a href="#" class="btn-1">VER PRODUCTOS</a>
+                
+                </div>
+            </div>
+            <div class="container-img-nosotros">
+                <img src="assets/img/nosotros/n1.png" alt="nosotros">
+            </div>
+        </div>
+    </div>
+ </section>
+ <!-- FIN QUIENES SOMOS-->
+
+
+ <!-- Mision y Vision-->
+  <section class="bg-color-nosotros pd-botton">
+    <div class="w100">
+        <div class="flex-container-mision">
+            <div class="container-img-mision">
+                <img src="assets/img/nosotros/vision.png" alt="">
+            </div>
+            <div class="container-flex-vision">
+                <div class="mision">
+                    <h3>MISÍON</h3>
+                    <p>
+                        Brindar soluciones integrales en el rubro eléctrico mediante la venta de materiales de alta calidad y la ejecución de obras de baja y media tensión, garantizando seguridad, eficiencia y confianza en cada proyecto. Nuestro compromiso es satisfacer las necesidades de nuestros clientes con productos certificados, asesoría técnica especializada y un servicio responsable orientado a la excelencia.
+                    </p>
+                </div>
+
+                <div class="mision vision">
+                    <h3>VISIÓN</h3>
+                    <p>
+                        Ser reconocidos a nivel nacional como una empresa líder en soluciones eléctricas, destacando por la calidad de nuestros productos, la eficiencia de nuestras obras y la innovación tecnológica aplicada a cada servicio, contribuyendo al desarrollo seguro y sostenible del sector eléctrico.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+ <!-- Fin Mision y Vision-->
+
+
+ <!-- NUESTROS VALORES  -->
+  <section class="bg-valores">
+    <h2 class="subtitleGen color-white">NUESTROS VALORES</h2>
+    <div class="w100">
+        <div class="flex-container-Values">
+            <div class="Values">
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <p>Calidad</p>
+            </div>
+
+            <div class="Values">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <p>Calidad</p>
+            </div>
+
+            <div class="Values">
+                <i class="fa-solid fa-circle-check"></i>
+                <p>Calidad</p>
+            </div>
+
+            <div class="Values">
+                <i class="fa-solid fa-handshake-angle"></i>
+                <p>Calidad</p>
+            </div>
+
+        </div>
+    </div>
+  </section>
+ <!-- FIN VALORES-->
+
+<!-- SLAIDER TESTIMONIO-->
+   <section >
+    <div class="w100">
+     
+        <h2 class="subtitleGen">TESTIMONIOS <span>CLIENTES</span></h2>
+    
+
+
+        <!-- Contenedor Swiper para testimonios -->
+        <div class="ContenedorFlexTestimonio swiper testimonioSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 6 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+            </div>
+            
+            <!-- Paginación opcional -->
+            <!-- Agregar este div dentro del swiper -->
+    <div class="swiper-pagination"></div>
+        </div>
+    </div>
+   </section>
+  <!-- FIN TESTIMONIO-->
+
+  <!--  SLAIDER LOGO-->
+    <div class="bgGray">
+      <div class="w100">
+        <div class="logos-container">
+          <!-- Flecha anterior -->
+          <!--                             
+                <div class="logos-swiper-nav prev"><i class="fa-solid fa-angle-left"></i></div>
+                -->
+          <!-- Contenedor del slider -->
+          <div class="swiper logos-swiper">
+            <div class="swiper-wrapper logos-wrapper">
+              <!-- Logo 1 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-1.png"
+                  alt="Logo 1"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 2 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-2.png"
+                  alt="Logo 2"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 3 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-3.png"
+                  alt="Logo 3"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 4 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-4.png"
+                  alt="Logo 4"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 5 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-5.png"
+                  alt="Logo 5"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 5 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-6.png"
+                  alt="Logo 5"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 5 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-7.png"
+                  alt="Logo 5"
+                  class="logo-img"
+                />
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- FIN SLAIDER LOGO-->
+
+
+
+ <footer>
+    <div class="w100">
+      <div class="flex-container-footer">
+        <div class="footer">
+          <a href="index.html" class="container-img-footer">
+            <img src="assets/img/LOGO.png" alt="">
+          </a>
+          <div class="flex-container-iconos">
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-envelope"></i> ventas@construcsolutions.com</a></div>
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-phone"></i> +51 933 354 836</a></div>
+          </div>
+          
+          <div class="flex-redes">
+            
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          
+          
+          
+        </div>
+
+        <div class="footer">
+          <h3>LA EMPRESA</h3>
+          <a class="flecha" href="nosotros.html"><i class="fa-solid fa-play"></i> NOSOTROS</a>
+          <a class="flecha" href="detalleProducto.html"><i class="fa-solid fa-play"></i> PRODUCTOS</a>
+          <a class="flecha" href="contacto.html"><i class="fa-solid fa-play"></i> CONTACTO</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> Lunes – Viernes: 9.00am – 6:00pm </a>
+        </div>
+
+        <div class="footer">
+          <h3>CATEGORÍAS</h3>
+          <a class="flecha" href="conectores.html"><i class="fa-solid fa-play"></i> CONECTORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> TERMINACIONES - EMPALMES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> AISLADORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i>CABLES Y CONDUCTORES </a>
+          <a class="flecha" href="categorias.html"><i class="fa-solid fa-play"></i>VER TODOS</a>
+        </div>
+
+        <div class="footer">
+          <h3>POLÍTICAS</h3>
+          <a class="flecha" href="politica-privacidad.html"><i class="fa-solid fa-play"></i> Política de privacidad</a>
+          <a class="flecha" href="libro-reclamaciones.html"><i class="fa-solid fa-play"></i> Términos y condiciones</a>
+          <a class="flecha" href="politica-de-envios.html"><i class="fa-solid fa-play"></i> Política de envíos</a>
+          <a href="libro-reclamaciones.html"><img src="assets/img/libro-reclamaciones.png" alt="libro-reclamaciones"></a>
+        </div>
+
+
+      
+      </div>
+    </div>
+  </footer>
+  <div class="Flexcopyright">
+    <p>© 2025 CONSTRUC SOLUTIONS S.A.C. Todos los derechos reservados.  |  <a target="_blank" href="https://www.enfoqueweb.pe/">Enfoque Web</a> </p>
+    <button class="btn-scrolltop" id="btn_scrolltop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  
+  </div>
+  <!-- iniciamos footer-->
+
+
+
+  <script>
+    const btn_scrolltop = document.getElementById("btn_scrolltop")
+    btn_scrolltop.addEventListener('click', () => {
+      window.scrollTo(0, 0)
+    })
+
+    window.onscroll = () => {
+    add_btn_scrolltop()
+    }
+
+    const add_btn_scrolltop = () => {
+    if (window.scrollY < 800) {
+      btn_scrolltop.classList.remove("btn-scrolltop-active")
+    } else {
+      btn_scrolltop.classList.add("btn-scrolltop-active")
+    }
+    }
+  </script>
+
+      
+
+    <script src="assets/js/nav.js"></script>
+       
+    <script src="assets/js/sliders.js"></script>
+
+    <!-- scrtip swipper -->
+       <script src="assets/swiper/swiper-bundle.min.js"></script>
+    <!-- fin -->
+  </body>
+</html>

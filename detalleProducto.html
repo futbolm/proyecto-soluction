@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Construc SolutionsV2</title>
+    
+
+    <!--  swiper slaider -->
+      <link rel="stylesheet" href="assets/swiper/swiper-bundle.min.css">
+    <!-- fin swiper slaider-->
+
+    <!-- YA DESCARGADO FONT-AWESOME-->
+      <link rel="stylesheet" href="assets/font-awesome/css/all.min.css">
+    <!--  -->
+    
+    
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/nav.css" />
+    <link rel="stylesheet" href="assets/css/colores.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+    <link rel="stylesheet" href="assets/css/testimonios.css">
+    <link rel="stylesheet" href="assets/css/sliders.css" />
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/nosotros.css">
+    <link rel="stylesheet" href="assets/css/conectors.css">
+    <link rel="stylesheet" href="assets/css/detalle-producto.css">
+    
+
+  </head>
+  <body>
+    <!-- BARRA SUPERIOR  -->
+    <div class="topBar">
+      <div class="topBarContent">
+        <div class="contactInfo">
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-brands fa-whatsapp"></i> +51 933 354 836</span
+            ></a
+          >
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-solid fa-envelope"></i>
+              ventas@construcsolutions.com</span
+            ></a
+          >
+        </div>
+        <div class="socialIcons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <header>
+      <div class="containerMenu">
+        <div class="overlayMenu"></div>
+
+        <!-- Logo -->
+        <div class="containerOpenLogo">
+          <a href="index.html">
+            <img src="assets/img/LOGO.png" alt="Josdri Tech" />
+          </a>
+        </div>
+
+        <!-- Navegación -->
+        <nav>
+          <ul class="idmenu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li class="submenu">
+              <a href="#" class="submenu-toggle">
+                PRODUCTOS
+                <i class="fa-solid fa-chevron-down flecha"></i>
+              </a>
+              <ul class="submenu-items">
+                <li><a href="conectores.html">Conectores</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="detalleProducto.html">Det-producto </a></li>
+              </ul>
+            </li>
+            <li><a href="servicio-alquiler.html">SERVICIO DE ALQUILER</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+          </ul>
+        </nav>
+
+        <!-- Iconos -->
+        <div class="containerButtons">
+          <div class="searchBox">
+            <!--  -->
+            <input
+              type="text"
+              placeholder="Buscar un producto..."
+              style="display: none"
+            />
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <div class="flexBuscador">
+            <!--Agregar para el response buscador-->
+            <div class="responseSearchButtonBox">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <span class="nav-bar" id="btnMenu"><span></span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="spaceNav"></div>
+
+    <!--buscador despejable-->
+    <div class="search-box">
+      <div class="search-wrapper">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Buscar productos..."
+        />
+        <button class="search-clear" type="button">
+          <i class="fas fa-times"></i>
+        </button>
+        <button class="search-submit" id="search-submit-btn" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+      <div class="search-results"></div>
+      <!--Va sin nada dentro ya que al escribir algun dato en el overlay recien me trae los datos-->
+      <button class="search-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="overlay"></div>
+    <!---->
+
+    <div class="w100">
+        <div class="container-menus">
+            <a href="" class="colors-oscuro">Inicio</a> <span>/</span> <a href="" class="colors-oscuro">Productos</a> <span>/</span> <a href="" class="azul-fuerte">Conectores</a> <span>/</span><a href="" class="azul-claro">Terminales, Conectores Tipo codo RSTI</a>
+        </div>
+    </div>
+
+    <section>
+        <div class="w100">
+            <div class="product-container">
+            <!-- Product Gallery Section -->
+            <div class="product-gallery">
+                <div class="main-image-container" id="mainImageContainer">
+                    <img src="assets/img/detaller-producto/detalle-producto.png" alt="Envase Biodegradable 500 ml" class="main-image" id="mainImage">
+                    <div class="maximoze-img">
+                    <i class="fas fa-maximize"></i>
+                </div>
+                </div>
+                <div class="thumbnail-container">
+                    <button class="thumbnail-nav prev" id="thumbPrev">&#10094;</button>
+                    <div class="thumbnails" id="thumbnails">
+                        <img src="assets/img/products/p1.png" alt="Vista frontal" class="thumbnail active" data-index="0">
+                        <img src="assets/img/products/p1.png" alt="Vista lateral" class="thumbnail" data-index="1">
+                        <img src="assets/img/products/p1.png" alt="Vista superior" class="thumbnail" data-index="2">
+                        <img src="assets/img/products/p1.png" alt="Cerrado" class="thumbnail" data-index="3">
+                        <img src="assets/img/products/p1.png" alt="Con alimentos" class="thumbnail" data-index="4">
+                    </div>
+                    <button class="thumbnail-nav next" id="thumbNext">&#10095;</button>
+                </div>
+
+                
+                <!-- Lightbox -->
+                <div class="lightbox" id="lightbox">
+                    <span class="lightbox-close" id="lightboxClose">&times;</span>
+                    <div class="lightbox-content">
+                        <img src="" alt="" class="lightbox-img" id="lightboxImg">
+                    </div>
+                    <button class="lightbox-nav prev" id="lightboxPrev">&#10094;</button>
+                    <button class="lightbox-nav next" id="lightboxNext">&#10095;</button>
+                </div>
+                
+
+            </div>
+
+            <div class="product-details">
+                <h2>Terminales, Conectores Tipo codo RSTI</h2>
+                <p class="product-details-subTitle">CONECTORES</p>
+                <div class="container-marca-stock">
+                    <p class="stock-colors stock">Stock: <span class="green">EN STOCK</span></p>
+                    <p class="stock-colors ">Marca: <span class="color-nombre">NOMBRE</span></p>
+
+                </div>
+                <div class="container-text-detalle">
+                    Los conectores separables apantallados Raychem RSTI-58 de TE Connectivity (TE) están diseñados para conectar cables poliméricos de uno o tres núcleos a equipos de conmutación aislados en gas de media tensión y otros equipos utilizando bushings tipo "C" (EN50180/EN50181) especificados para 630/1250 A hasta 24 kV.
+                </div>
+
+                <div class="flex-button">
+                    
+                    <a href="#" class="btn-1 btn-ficha"><i class="fas fa-download"></i> Ficha Técnica</a>
+                    
+                </div>
+                <!--   
+                <div>
+                    <a href=""><i class="fab fa-whatsapp"></i> Solicitar por WhatsApp</a>
+                </div>
+                 -->
+                <div class="flex-button">
+                    
+                    <a href="#" class="btn-1 WhatsApp-btn"><i class="fab fa-whatsapp"></i> Solicitar por WhatsApp</a>
+                    
+                </div>
+
+
+            </div>
+
+        </div>
+        </div>
+    </section>
+    <section>
+        <div class="w100">
+            <div class="detalails-adicional">
+                <h3>DETALLE ADICIONALES</h3>
+                <div class="contenaider-details">
+                
+                     Los conectores codo tipo t Raychem RSTI-58 de TE están equipados con 
+                     un punto de prueba capacitivo para determinar si el circuito está energizado.  Este punto de prueba está protegido por una tapa conductora. Después de la preparación y lubricación del cable, simplemente se desliza el adaptador de control de tensión en su lugar, seguido por el cuerpo del conector apantallado. Estos dos componentes se pueden instalar en prácticamente cualquier condición. Un sistema de montaje separable garantiza una fácil instalación del conector en el buje.
+                    
+               
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="w100">
+            <h2 class="subtitleGen">PRODUCTOS <span>RELACIONADOS</span></h2>
+            <div class="flex-container-conectores  container-productos-relacionados">
+                
+
+                <div class="flex-contenedor width-100">
+                    
+
+                    <div class="container-conector-flex">
+                        <div class="conectores">
+                            <a href="detalleProducto.html">
+                                <div class="container-img-conector">
+                                    <img src="assets/img/conectores/c1.png" alt="">
+                                    <!-- ETIQUETA -->
+                                        <div class="etiqueta">Oferta</div>
+                                    <!-- FIN ETIQUETA -->
+                                </div>
+                                <div class="container-content">
+                                    <h3 class="container-name">
+                                    Terminales, Conectores Tipo codo RSTI
+                                    </h3>
+                                </div>
+                                <div class="actions-container no-gap">
+                                    <!-- Botón "Ver detalles" -->
+                                    <a href="/detalle-del-producto" class="details-button">VER PRODUCTO</a>
+
+                                </div>
+                            </a>
+                        </div>
+                        <div class="conectores">
+                            <a href="detalleProducto.html">
+                                <div class="container-img-conector">
+                                    <img src="assets/img/conectores/c2.png" alt="">
+                                    <!-- ETIQUETA -->
+                                        <div class="etiqueta">Oferta</div>
+                                    <!-- FIN ETIQUETA -->
+                                </div>
+                                <div class="container-content">
+                                    <h3 class="container-name">
+                                    Terminales, Conectores Tipo codo RSTI
+                                    </h3>
+                                </div>
+                                <div class="actions-container no-gap">
+                                    <!-- Botón "Ver detalles" -->
+                                    <a href="/detalle-del-producto" class="details-button">VER PRODUCTO</a>
+
+                                </div>
+                            </a>
+                        </div>
+                        <div class="conectores">
+                            <a href="detalleProducto.html">
+                                <div class="container-img-conector">
+                                    <img src="assets/img/conectores/c3.png" alt="">
+                                </div>
+                                <div class="container-content">
+                                    <h3 class="container-name">
+                                    Terminales, Conectores Tipo codo RSTI
+                                    </h3>
+                                </div>
+                                <div class="actions-container no-gap">
+                                    <!-- Botón "Ver detalles" -->
+                                    <a href="/detalle-del-producto" class="details-button">VER PRODUCTO</a>
+
+                                </div>
+                            </a>
+                        </div>
+                        <div class="conectores">
+                            <a href="detalleProducto.html">
+                                <div class="container-img-conector">
+                                    <img src="assets/img/conectores/c4.png" alt="">
+                                </div>
+                                <div class="container-content">
+                                    <h3 class="container-name">
+                                    Terminales, Conectores Tipo codo RSTI
+                                    </h3>
+                                </div>
+                                <div class="actions-container no-gap">
+                                    <!-- Botón "Ver detalles" -->
+                                    <a href="/detalle-del-producto" class="details-button">VER PRODUCTO</a>
+
+                                </div>
+                            </a>
+                        </div>
+                        
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+  
+
+  <footer>
+    <div class="w100">
+      <div class="flex-container-footer">
+        <div class="footer">
+          <a href="index.html" class="container-img-footer">
+            <img src="assets/img/LOGO.png" alt="">
+          </a>
+          <div class="flex-container-iconos">
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-envelope"></i> ventas@construcsolutions.com</a></div>
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-phone"></i> +51 933 354 836</a></div>
+          </div>
+          
+          <div class="flex-redes">
+            
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          
+          
+          
+        </div>
+
+        <div class="footer">
+          <h3>LA EMPRESA</h3>
+          <a class="flecha" href="nosotros.html"><i class="fa-solid fa-play"></i> NOSOTROS</a>
+          <a class="flecha" href="detalleProducto.html"><i class="fa-solid fa-play"></i> PRODUCTOS</a>
+          <a class="flecha" href="contacto.html"><i class="fa-solid fa-play"></i> CONTACTO</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> Lunes – Viernes: 9.00am – 6:00pm </a>
+        </div>
+
+        <div class="footer">
+          <h3>CATEGORÍAS</h3>
+          <a class="flecha" href="conectores.html"><i class="fa-solid fa-play"></i> CONECTORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> TERMINACIONES - EMPALMES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> AISLADORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i>CABLES Y CONDUCTORES </a>
+          <a class="flecha" href="categorias.html"><i class="fa-solid fa-play"></i>VER TODOS</a>
+        </div>
+
+        <div class="footer">
+          <h3>POLÍTICAS</h3>
+          <a class="flecha" href="politica-privacidad.html"><i class="fa-solid fa-play"></i> Política de privacidad</a>
+          <a class="flecha" href="libro-reclamaciones.html"><i class="fa-solid fa-play"></i> Términos y condiciones</a>
+          <a class="flecha" href="politica-de-envios.html"><i class="fa-solid fa-play"></i> Política de envíos</a>
+          <a href="libro-reclamaciones.html"><img src="assets/img/libro-reclamaciones.png" alt="libro-reclamaciones"></a>
+        </div>
+
+
+      
+      </div>
+    </div>
+  </footer>
+  <div class="Flexcopyright">
+    <p>© 2025 CONSTRUC SOLUTIONS S.A.C. Todos los derechos reservados.  |  <a target="_blank" href="https://www.enfoqueweb.pe/">Enfoque Web</a> </p>
+    <button class="btn-scrolltop" id="btn_scrolltop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+     
+  </div>
+  <!-- iniciamos footer-->
+
+
+
+  <script>
+    const btn_scrolltop = document.getElementById("btn_scrolltop")
+        btn_scrolltop.addEventListener('click', () => {
+        window.scrollTo(0, 0)
+        })
+
+        window.onscroll = () => {
+        add_btn_scrolltop()
+        }
+
+        const add_btn_scrolltop = () => {
+        if (window.scrollY < 800) {
+        btn_scrolltop.classList.remove("btn-scrolltop-active")
+        } else {
+        btn_scrolltop.classList.add("btn-scrolltop-active")
+        }
+    }
+  </script>
+
+      
+
+    <script src="assets/js/nav.js"></script>
+       
+    <!-- scrtip swipper -->
+       <script src="assets/swiper/swiper-bundle.min.js"></script>
+    <!-- fin -->
+     
+    <script src="assets/js/sliders.js"></script>
+    <script src="assets/js/details-prod.js"></script>
+  </body>
+</html>

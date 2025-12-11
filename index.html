@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Construc SolutionsV2</title>
+    
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/nav.css" />
+    <link rel="stylesheet" href="assets/css/colores.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+    <link rel="stylesheet" href="assets/css/testimonios.css">
+    <link rel="stylesheet" href="assets/css/sliders.css" />
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+
+      <!--  swiper slaider -->
+      <link rel="stylesheet" href="assets/swiper/swiper-bundle.min.css">
+      <!-- fin swiper slaider-->
+
+      <!-- YA DESCARGADO FONT-AWESOME-->
+      <link rel="stylesheet" href="assets/font-awesome/css/all.min.css">
+      <!--  -->
+
+    
+  
+  </head>
+  <body>
+    <!-- BARRA SUPERIOR  -->
+    <div class="topBar">
+      <div class="topBarContent">
+        <div class="contactInfo">
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-brands fa-whatsapp"></i> +51 933 354 836</span
+            ></a
+          >
+          <a href="#" style="color: white"
+            ><span
+              ><i class="fa-solid fa-envelope"></i>
+              ventas@construcsolutions.com</span
+            ></a
+          >
+        </div>
+        <div class="socialIcons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <header>
+      <div class="containerMenu">
+        <div class="overlayMenu"></div>
+
+        <!-- Logo -->
+        <div class="containerOpenLogo">
+          <a href="index.html">
+            <img src="assets/img/LOGO.png" alt="Josdri Tech" />
+          </a>
+        </div>
+
+        <!-- Navegación -->
+        <nav>
+          <ul class="idmenu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li class="submenu">
+              <a href="#" class="submenu-toggle">
+                PRODUCTOS
+                <i class="fa-solid fa-chevron-down flecha"></i>
+              </a>
+              <ul class="submenu-items">
+                <li><a href="conectores.html">Conectores</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="detalleProducto.html">Det-producto </a></li>
+              </ul>
+            </li>
+            <li><a href="servicio-alquiler.html">SERVICIO DE ALQUILER</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+          </ul>
+        </nav>
+
+        <!-- Iconos -->
+        <div class="containerButtons">
+          <div class="searchBox">
+            <!--  -->
+            <input
+              type="text"
+              placeholder="Buscar un producto..."
+              style="display: none"
+            />
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <div class="flexBuscador">
+            <!--Agregar para el response buscador-->
+            <div class="responseSearchButtonBox">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <span class="nav-bar" id="btnMenu"><span></span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="spaceNav"></div>
+
+    <!--buscador despejable-->
+    <div class="search-box ">
+      <div class="search-wrapper">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Buscar productos..."
+        />
+        <button class="search-clear" type="button">
+          <i class="fas fa-times"></i>
+        </button>
+        <button class="search-submit" id="search-submit-btn" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+      <div class="search-results"></div>
+      <!--Va sin nada dentro ya que al escribir algun dato en el overlay recien me trae los datos-->
+      <button class="search-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="overlay"></div>
+    <!---->
+
+    <!-- EMPEZAMOS BANNER -->
+
+    <section>
+      <div class="w100">
+        <div class="flex-container-banner">
+          <div class="container-text-banner">
+            <h2 class="titulo">PRODUCTOS ELÉCTRICOS</h2>
+            <p class="parrafo">
+              Contamos con productos eléctricos para todo tipo de proyectos,
+              explora nuestras categorías, elige tu producto y cotiza con
+              nosotros.
+            </p>
+            <div class="flex-button">
+              
+              <a href="#" class="btn-1">VER PRODUCTOS</a>
+              <a href="#" class="btn-2">VER SERVICIOS DE ALQUILER</a>
+            </div>
+          </div>
+
+          <div class="container-img-banner">
+            <img src="assets/img/banner-ori.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIN BANNER -->
+
+    <!-- SERVICIOS - BANNER-->
+    <section>
+      <div class="w100">
+        <div class="flex-container-service">
+          <div class="service">
+            <div class="container-icono-service">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <div class="info-service">
+              <h3>ENVIOS A TODO EL PERÚ</h3>
+              <p>Elige tu producto te lo enviamos</p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="container-icono-service">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <div class="info-service">
+              <h3>ENVIOS A TODO EL PERÚ</h3>
+              <p>Elige tu producto te lo enviamos</p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="container-icono-service">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="info-service">
+              <h3>ENVIOS A TODO EL PERÚ</h3>
+              <p>Elige tu producto te lo enviamos</p>
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="container-icono-service">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <div class="info-service">
+              <h3>ENVIOS A TODO EL PERÚ</h3>
+              <p>Elige tu producto te lo enviamos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FIN SERVICIO BANNER -->
+
+    <!-- slaider productos-->
+    <section>
+      <div class="w100">
+        <h2 class="subtitleGen">ÚLTIMOS <span>PRODUCTOS</span></h2>
+        <p class="parrafo-prod">
+          Conoce los productos más nuevos que tenemos para ti
+        </p>
+        <div class="products-container">
+          <!-- Flechas de navegación -->
+          <div class="products-swiper-nav prev">
+            <i class="fa-solid fa-angle-left"></i>
+          </div>
+
+          <div class="swiper products-swiper">
+            <div class="swiper-wrapper products-wrapper">
+              <!-- Producto 1 -->
+              <div class="swiper-slide product-item">
+               
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                    <!-- ETIQUETA -->
+                    <div class="etiqueta">Oferta</div>
+                    <!-- FIN ETIQUETA -->
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+       
+                <div class="product-gray-box">
+                
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                  
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 2 -->
+              <div class="swiper-slide product-item">
+              
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <!-- Caja inferior -->
+                <div class="product-gray-box">
+                
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                  
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 3 -->
+              <div class="swiper-slide product-item">
+               
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <div class="product-gray-box">
+                 
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                   
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 4 -->
+              <div class="swiper-slide product-item">
+              
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <!-- Caja inferior -->
+                <div class="product-gray-box">
+                 
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 5 -->
+              <div class="swiper-slide product-item">
+                <!-- Enlace general (imagen + título) -->
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <div class="product-gray-box">
+                 
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fin de los productos -->
+            </div>
+          </div>
+
+          <!-- Flecha siguiente -->
+          <div class="products-swiper-nav next">
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+        </div>
+
+        <div class="Container-button">
+          <a href="" class="btn-ver-todo">VER TODOS</a>
+        </div>
+      </div>
+    </section>
+    <!-- fin slaider Productos -->
+
+    <!-- banner 2-->
+    <div class="seperaction-Div">
+      <div class="w100">
+        <div class="flex-container-banner-two">
+          <div class="container-text-button">
+            <div class="container-text">
+              <h3>
+                Venta y distribución de materiales eléctricos de baja y media
+                tensión
+              </h3>
+            </div>
+            <div class="container-button">
+              <div class="flex-button flex-button-2">
+                <a href="" class="btn-1 borde-white">VER PRODUCTOS</a>
+                <a href="" class="btn-2">VER SERVICIOS DE ALQUILER</a>
+              </div>
+            </div>
+          </div>
+          <div class="container-img-banner-two">
+            <img src="assets/img/banner/banner-2.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- fin banner 2-->
+
+    <!--  SLAIDER LOGO-->
+    <div class="bgGray">
+      <div class="w100">
+        <div class="logos-container">
+         
+          <!-- Contenedor del slider -->
+          <div class="swiper logos-swiper">
+            <div class="swiper-wrapper logos-wrapper">
+              <!-- Logo 1 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-1.png"
+                  alt="Logo 1"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 2 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-2.png"
+                  alt="Logo 2"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 3 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-3.png"
+                  alt="Logo 3"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 4 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-4.png"
+                  alt="Logo 4"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 5 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-5.png"
+                  alt="Logo 5"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 5 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-6.png"
+                  alt="Logo 5"
+                  class="logo-img"
+                />
+              </div>
+
+              <!-- Logo 5 -->
+              <div class="swiper-slide logo-item">
+                <img
+                  src="assets/img/logo/logo-7.png"
+                  alt="Logo 5"
+                  class="logo-img"
+                />
+              </div>
+            </div>
+          </div>
+
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- FIN SLAIDER LOGO-->
+
+    <!-- slaider Categorias-->
+    <section>
+      <div class="w100">
+        <h2 class="subtitleGen">NUESTRAS <span>CATEGORÍAS</span></h2>
+        <p class="parrafo-prod">
+          Elige la de tu preferencia y explora nuestros productos.
+        </p>
+        <div class="products-container">
+          <!-- Flechas de navegación -->
+          <div class="categories-swiper-nav prev">
+            <i class="fa-solid fa-angle-left"></i>
+          </div>
+        
+          <div class="swiper categorias-swiper">
+            <div class="swiper-wrapper products-wrapper">
+              <!-- Producto 1 -->
+              <div class="swiper-slide product-item">
+             
+                <a href="categorias.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                    <!-- ETIQUETA -->
+                     <!--                                    
+                    <div class="etiqueta">Oferta</div>-->
+                    <!-- FIN ETIQUETA -->
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name text-center text-categorias">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Producto 2 -->
+              <div class="swiper-slide product-item">
+                
+                <a href="categorias.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name text-center text-categorias">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Producto 3 -->
+              <div class="swiper-slide product-item">
+               
+                <a href="categorias.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name text-center text-categorias">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Producto 4 -->
+              <div class="swiper-slide product-item">
+                
+                <a href="categorias.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name text-center text-categorias">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Producto 5 -->
+              <div class="swiper-slide product-item">
+                
+                <a href="categorias.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name text-center text-categorias">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+              </div>
+
+              <div class="swiper-slide product-item">
+               
+                <a href="categorias.html" class="block">
+                  <div class="product-image-container">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name text-center text-categorias">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Fin de los productos -->
+            </div>
+          </div>
+
+          
+          <div class="categories-swiper-nav next">
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+        </div>
+
+        <div class="Container-button">
+          <a href="" class="btn-ver-todo">VER TODOS</a>
+        </div>
+      </div>
+    </section>
+    <!-- fin slaider Categorias -->
+
+    <!-- slaider productos destacados-->
+    <section class="bg-color-prod-destacados">
+      <div class="w100">
+        <h2 class="subtitleGen">PRODUCTOS <span>DESTACADOS</span></h2>
+        <p class="parrafo-prod">
+          Productos más pedidos para todo tipo de proyecto
+        </p>
+        <div class="products-container prodDestacado">
+          <!-- Flechas de navegación -->
+          <div class="prodDestacado-swiper-nav prev">
+            <i class="fa-solid fa-angle-left"></i>
+          </div>
+
+          <div class="swiper prodDestacado-swiper">
+            <div class="swiper-wrapper products-wrapper">
+              <!-- Producto 1 -->
+              <div class="swiper-slide product-item">
+                <!-- Enlace general (imagen + título) -->
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container bg-white">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                    <!-- ETIQUETA -->
+                    <div class="etiqueta">Oferta</div>
+                    <!-- FIN ETIQUETA -->
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <!-- Caja inferior -->
+                <div class="product-gray-box">
+                  
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 2 -->
+              <div class="swiper-slide product-item">
+                <!-- Enlace general (imagen + título) -->
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container bg-white">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <!-- Caja inferior -->
+                <div class="product-gray-box">
+                
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                   
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 3 -->
+              <div class="swiper-slide product-item">
+                <!-- Enlace general (imagen + título) -->
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container bg-white">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                <!-- Caja inferior -->
+                <div class="product-gray-box">
+                
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                 
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 4 -->
+              <div class="swiper-slide product-item">
+                
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container bg-white">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+                
+                <div class="product-gray-box">
+                
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                  </div>
+                </div>
+              </div>
+
+              <!-- Producto 5 -->
+              <div class="swiper-slide product-item">
+                
+                <a href="detalleProducto.html" class="block">
+                  <div class="product-image-container bg-white">
+                    <img
+                      src="assets/img/products/p1.png"
+                      alt="Bandeja de Trigo"
+                      class="product-image"
+                    />
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-name">
+                      Terminales, Conectores Tipo codo RSTI
+                    </h3>
+                  </div>
+                </a>
+
+               
+                <div class="product-gray-box">
+                 
+                  <div class="actions-container">
+                    <!-- Botón "Ver detalles" -->
+                    <a href="detalleProducto.html" class="details-button"
+                      >VER PRODUCTO</a
+                    >
+
+                   
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fin de los productos -->
+            </div>
+          </div>
+
+          <!-- Flecha siguiente -->
+          <div class="prodDestacado-swiper-nav next">
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+        </div>
+
+        <div class="Container-button">
+          <a href="" class="btn-ver-todo">VER TODOS</a>
+        </div>
+      </div>
+    </section>
+    <!-- fin  slaider productos destacados -->
+
+   
+
+
+<!-- SLAIDER TESTIMONIO-->
+   <section >
+    <div class="w100">
+     
+        <h2 class="subtitleGen">TESTIMONIOS <span>CLIENTES</span></h2>
+    
+
+
+        <!-- Contenedor Swiper para testimonios -->
+        <div class="ContenedorFlexTestimonio swiper testimonioSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+
+                <!-- Slide 6 -->
+                <div class="Testimonio swiper-slide">
+                    <div class="flex-arrows-star">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                      “Gracias a Construc pudimos cultimar con nuestro proyecto de construcción 100% recomendados”
+                    </p>
+                    <h3>PACO VELARDE</h3>
+                </div>
+            </div>
+            
+    <div class="swiper-pagination"></div>
+        </div>
+    </div>
+   </section>
+   <!-- FIN TESTIMONIO-->
+  <footer>
+    <div class="w100">
+      <div class="flex-container-footer">
+        <div class="footer">
+          <a href="index.html" class="container-img-footer">
+            <img src="assets/img/LOGO.png" alt="">
+          </a>
+          <div class="flex-container-iconos">
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-envelope"></i> ventas@construcsolutions.com</a></div>
+            <div class="flex-icono"><a href="#"><i class="fa-solid fa-phone"></i> +51 933 354 836</a></div>
+          </div>
+          
+          <div class="flex-redes">
+            
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="redes-sociales"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          
+          
+          
+        </div>
+
+        <div class="footer">
+          <h3>LA EMPRESA</h3>
+          <a class="flecha" href="nosotros.html"><i class="fa-solid fa-play"></i> NOSOTROS</a>
+          <a class="flecha" href="detalleProducto.html"><i class="fa-solid fa-play"></i> PRODUCTOS</a>
+          <a class="flecha" href="contacto.html"><i class="fa-solid fa-play"></i> CONTACTO</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> Lunes – Viernes: 9.00am – 6:00pm </a>
+        </div>
+
+        <div class="footer">
+          <h3>CATEGORÍAS</h3>
+          <a class="flecha" href="conectores.html"><i class="fa-solid fa-play"></i> CONECTORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> TERMINACIONES - EMPALMES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i> AISLADORES</a>
+          <a class="flecha" href="#"><i class="fa-solid fa-play"></i>CABLES Y CONDUCTORES </a>
+          <a class="flecha" href="categorias.html"><i class="fa-solid fa-play"></i>VER TODOS</a>
+        </div>
+
+        <div class="footer">
+          <h3>POLÍTICAS</h3>
+          <a class="flecha" href="politica-privacidad.html"><i class="fa-solid fa-play"></i> Política de privacidad</a>
+          <a class="flecha" href="libro-reclamaciones.html"><i class="fa-solid fa-play"></i> Términos y condiciones</a>
+          <a class="flecha" href="politica-de-envios.html"><i class="fa-solid fa-play"></i> Política de envíos</a>
+          <a href="libro-reclamaciones.html"><img src="assets/img/libro-reclamaciones.png" alt="libro-reclamaciones"></a>
+        </div>
+
+
+      
+      </div>
+    </div>
+  </footer>
+  <div class="Flexcopyright">
+    <p>© 2025 CONSTRUC SOLUTIONS S.A.C. Todos los derechos reservados.  |  <a target="_blank" href="https://www.enfoqueweb.pe/">Enfoque Web</a> </p>
+    <button class="btn-scrolltop" id="btn_scrolltop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+        
+  </div>
+  <!-- iniciamos footer-->
+
+
+
+  <script>
+    const btn_scrolltop = document.getElementById("btn_scrolltop")
+    btn_scrolltop.addEventListener('click', () => {
+      window.scrollTo(0, 0)
+    })
+
+    window.onscroll = () => {
+    add_btn_scrolltop()
+    }
+
+    const add_btn_scrolltop = () => {
+    if (window.scrollY < 800) {
+      btn_scrolltop.classList.remove("btn-scrolltop-active")
+    } else {
+      btn_scrolltop.classList.add("btn-scrolltop-active")
+    }
+    }
+  </script>
+
+      
+
+    <script src="assets/js/nav.js"></script>
+       
+    <script src="assets/swiper/swiper-bundle.min.js"></script>
+     
+    <script src="assets/js/sliders.js"></script>
+  </body>
+</html>
